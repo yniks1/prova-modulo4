@@ -20,64 +20,64 @@ type Question = {
 
 const QUESTIONS: Question[] = [
   {
-    prompt: "Qual é a diferença técnica entre 'Fato Gerador' e 'Evento'?",
+    prompt: "Quais dos seguintes motivos geram recusa de atendimento (Sem Cobertura)?",
     options: [
-      "Fato gerador é a placa do veículo; Evento é o nome do associado.",
-      "Fato gerador é o motivo que origina a abertura do protocolo; Evento corresponde à descrição da ocorrência relatada e identificação do tipo de serviço.",
-      "São sinônimos e não possuem distinção no sistema.",
-      "Fato gerador é o tipo de cobertura; Evento é a data do contrato."
-    ],
-    correctIndex: 1,
-  },
-  {
-    prompt: "No fator gerador 'Incêndio', qual é a principal regra de segurança para a remoção?",
-    options: [
-      "Enviar um caminhão Munck com extintores.",
-      "A remoção somente poderá ser realizada após o completo resfriamento da estrutura, garantindo a segurança da operação.",
-      "O reboque não cobre nenhum caso de incêndio, sendo necessário o abandono do veículo.",
-      "O veículo deve ser removido com o fogo ativo para não obstruir a via."
-    ],
-    correctIndex: 1,
-  },
-  {
-    prompt: "Após abrir um protocolo de 'Furto ou Roubo', qual providência interna é de extrema importância?",
-    options: [
-      "Acionar a Polícia Militar.",
-      "Solicitar à supervisão o envio imediato da comunicação via WhatsApp, informando a associação sobre a ocorrência.",
-      "Cancelar o plano do cliente no sistema.",
-      "Enviar um táxi para delegacia sem autorização prévia."
-    ],
-    correctIndex: 1,
-  },
-  {
-    prompt: "Em qual situação técnica do veículo é necessário o envio do equipamento 'Patins'?",
-    options: [
-      "Quando o veículo está atolado em via de terra.",
-      "Quando o veículo está estacionado em uma ladeira íngreme.",
-      "Quando o veículo se encontra com as rodas travadas, para realizar a remoção de forma segura.",
-      "Exclusivamente no caso de capotamento."
+      "Pane seca e pneu furado em zona rural.",
+      "Veículos que perderam as chaves em shoppings.",
+      "Vias não cadastradas, veículos atolados, em oficina ou apreendidos por descumprimento das leis de trânsito.",
+      "Acidentes com perda total do veículo em horário noturno."
     ],
     correctIndex: 2,
   },
   {
-    prompt: "Em que cenários é indispensável a utilização de um carro de apoio (BONGO ou HR)?",
+    prompt: "Qual é a diretriz da Assistência 24 horas referente a veículos carregados?",
     options: [
-      "Apenas em estradas de terra.",
-      "Em rodovias com velocidade superior a 100 km/h.",
-      "Quando o veículo se encontra em garagens, estacionamentos de subsolo, shoppings, becos e ruas estreitas.",
-      "Quando há mais de cinco ocupantes no veículo."
+      "A assistência se responsabiliza totalmente pela integridade da mercadoria transportada.",
+      "O prestador tem o dever legal de guardar a carga.",
+      "A cobertura não contempla a remoção da carga, sendo válida apenas para o veículo, e a Central não transporta animais de estimação.",
+      "O veículo só é removido se o cliente descartar a carga na via."
     ],
     correctIndex: 2,
   },
   {
-    prompt: "Como funciona a regra de 'Continuidade' de serviço?",
+    prompt: "Como proceder quando o cliente aciona a assistência em uma rodovia privatizada (pedagiada)?",
     options: [
-      "É a transferência do reboque para um terceiro veículo.",
-      "É facultada fora do horário comercial, permitindo encaminhar o veículo para residência/base e, no primeiro dia útil, solicitar novo reboque sem contabilizar nova utilização.",
-      "É a continuidade do reboque por mais de 500 km.",
-      "É a garantia de que o veículo terá acompanhamento na oficina durante o reparo."
+      "Enviar o guincho plataforma imediatamente para a via.",
+      "Orientar a entrar em contato com o telefone da via para verificar a possibilidade de remoção até um ponto de apoio, solicitando reboque da central a partir dali.",
+      "Negar o serviço, pois a assistência não cobre ocorrências em estradas asfaltadas.",
+      "Acionar a Polícia Rodoviária para guinchar o carro."
     ],
     correctIndex: 1,
+  },
+  {
+    prompt: "É permitido realizar a remoção do veículo de um terceiro envolvido na ocorrência?",
+    options: [
+      "Sim, desde que o terceiro concorde.",
+      "Não, em regra a cobertura é destinada exclusivamente ao veículo do cliente cadastrado no sistema.",
+      "Sim, mas apenas se o terceiro pagar uma taxa de R$ 150,00.",
+      "Sim, se a colisão for na parte traseira do veículo do cliente."
+    ],
+    correctIndex: 1,
+  },
+  {
+    prompt: "Qual o cuidado obrigatório que o atendente deve ter em caso de 'Cancelamento'?",
+    options: [
+      "Cancelar e informar o cliente de que ele perdeu o direito à cobertura mensal.",
+      "Nunca cancelar o serviço sem antes comunicar o setor de acionamento.",
+      "Solicitar fotos do veículo reparado antes de cancelar.",
+      "Exigir que o pedido de cancelamento seja feito exclusivamente por e-mail formal."
+    ],
+    correctIndex: 1,
+  },
+  {
+    prompt: "Em relação aos prazos e prévias de atendimento, qual é a orientação para o atendente que está em linha com o cliente?",
+    options: [
+      "Prometer um prazo fixo de 30 minutos para fidelizar o cliente.",
+      "Garantir que, se o guincho atrasar, o cliente não pagará franquia.",
+      "Afirmar uma prévia exata com base no Google Maps no momento da ligação.",
+      "Não prometer retorno ou prévia, pois o tempo exato é dinâmico e fornecer essa informação é de competência do setor de acionamento."
+    ],
+    correctIndex: 3,
   }
 ];
 
